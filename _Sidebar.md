@@ -1,5 +1,5 @@
 **Developer Space**
-* [[Creating a Controller]]
+* [[Naming Conventions]]
 * [[Creating a Directive]]
 * [[Creating a Service]]
 * [[Creating a Helper]]
